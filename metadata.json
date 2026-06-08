@@ -1,0 +1,6 @@
+{
+  "name": "Registro de Clientes e Fluxo Git",
+  "description": "Painel interativo para simular o cadastro de clientes, executar a função SQL de contagem diária e visualizar o fluxo Git de commits e push.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
